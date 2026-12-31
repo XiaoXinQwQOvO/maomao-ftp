@@ -1,0 +1,189 @@
+:root {
+  color-scheme: light;
+  --neutral-0: #fff;
+  --neutral-25: #faf9f7;
+  --neutral-50: #f6f5f2;
+  --neutral-75: #f2f0ed;
+  --neutral-100: #ebe8e3;
+  --neutral-150: #e1ded9;
+  --neutral-250: #c5c0ba;
+  --neutral-400: #9e9891;
+  --neutral-500: #79736d;
+  --neutral-600: #706a64;
+  --neutral-700: #544f49;
+  --neutral-800: #393531;
+  --neutral-850: #312e2b;
+  --neutral-875: #2c2926;
+  --neutral-900: #24211f;
+  --neutral-925: #1d1b19;
+  --neutral-950: #181614;
+  --clay-50: #fbece4;
+  --clay-300: #ef9a78;
+  --clay-400: #dd7855;
+  --clay-500: #cf623e;
+  --clay-600: #c2542d;
+  --clay-700: #aa4521;
+  --clay-900: #452b21;
+  --bg: var(--neutral-0);
+  --bg-subtle: var(--neutral-25);
+  --surface: var(--neutral-0);
+  --surface-muted: var(--neutral-50);
+  --surface-hover: var(--neutral-75);
+  --surface-pressed: var(--neutral-100);
+  --surface-glass: rgb(255 255 255 / 86%);
+  --scrim: rgb(42 33 26 / 24%);
+  --text: var(--neutral-900);
+  --text-muted: var(--neutral-600);
+  --border: var(--neutral-100);
+  --border-strong: var(--neutral-250);
+  --accent: var(--clay-600);
+  --accent-hover: var(--clay-700);
+  --accent-ink: var(--clay-700);
+  --accent-subtle: var(--clay-50);
+  --on-accent: var(--neutral-0);
+  --brand: var(--clay-500);
+  --brand-secondary: var(--neutral-600);
+  --art-stroke: var(--neutral-700);
+  --art-faint: var(--neutral-250);
+  --focus-ring: var(--clay-500);
+  --warning: #936020;
+  --danger: #b03b2b;
+  --on-danger: var(--neutral-0);
+  --thumb: var(--neutral-0);
+  --shadow-xs: 0 0.0625rem 0.125rem rgb(58 41 24 / 7%);
+  --shadow-sm: 0 0.125rem 0.5rem rgb(58 41 24 / 8%);
+  --shadow-md: 0 0.5rem 1.75rem rgb(58 41 24 / 10%);
+  --shadow-lg: 0 1.25rem 4rem rgb(44 32 20 / 15%);
+  --blur-glass: blur(1.25rem);
+  --opacity-disabled: 0.45;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-7: 1.75rem;
+  --space-8: 2rem;
+  --space-9: 2.25rem;
+  --space-10: 2.5rem;
+  --space-11: 2.75rem;
+  --space-12: 3rem;
+  --space-14: 3.5rem;
+  --space-16: 4rem;
+  --space-18: 4.5rem;
+  --space-20: 5rem;
+  --space-22: 5.5rem;
+  --space-24: 6rem;
+  --space-28: 7rem;
+  --space-32: 8rem;
+  --space-36: 9rem;
+  --space-40: 10rem;
+  --space-44: 11rem;
+  --radius-check: 0.25rem;
+  --radius-sm: 0.625rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 100vmax;
+  --line: 0.0625rem;
+  --stroke: 0.125rem;
+  --focus-offset: 0.125rem;
+  --page-column: 42rem;
+  --page-inset: var(--space-8);
+  --sidebar-width: clamp(12rem, 21vw, 14rem);
+  --title-height: var(--space-10);
+  --nav-clearance: var(--space-12);
+  --control-height: var(--space-11);
+  --modal-width: 29rem;
+  --modal-wide: 36rem;
+  --icon-inline: 1.25rem;
+  --icon-button: 1.125rem;
+  --icon-small: 1rem;
+  --icon-nav: 1.375rem;
+  --icon-window: 0.875rem;
+  --icon-large: 1.75rem;
+  --switch-knob: 1.125rem;
+  --switch-inset: 0.1875rem;
+  --font-local: "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei";
+  --font-sans: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Segoe UI Variable Text",
+    "Segoe UI", var(--font-local), sans-serif;
+  --font-display: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display",
+    "Segoe UI", var(--font-local), sans-serif;
+  --font-tick: 0.6875rem;
+  --font-xs: 0.75rem;
+  --font-sm: 0.8125rem;
+  --font-md: 0.875rem;
+  --font-base: 0.9375rem;
+  --font-subtitle: 1rem;
+  --font-heading: 1.125rem;
+  --font-logo: 1.25rem;
+  --font-dialog: 1.375rem;
+  --font-title: 1.75rem;
+  --font-number: 1.875rem;
+  --font-reading: 4rem;
+  --leading: 1.375rem;
+  --weight-reading: 300;
+  --weight-body: 400;
+  --weight-label: 500;
+  --weight-title: 600;
+  --track-reading: -0.035em;
+  --track-title: -0.02em;
+  --duration-quick: 150ms;
+  --duration-base: 220ms;
+  --duration-slow: 320ms;
+  --duration-sweep: 900ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --press-scale: 0.97;
+  --ui-scale: 1;
+  font-size: calc(100% * var(--ui-scale));
+}
+
+.dark {
+  color-scheme: dark;
+  --bg: var(--neutral-950);
+  --bg-subtle: var(--neutral-925);
+  --surface: var(--neutral-900);
+  --surface-muted: var(--neutral-900);
+  --surface-hover: var(--neutral-875);
+  --surface-pressed: var(--neutral-800);
+  --surface-glass: rgb(24 22 20 / 88%);
+  --scrim: rgb(0 0 0 / 48%);
+  --text: var(--neutral-50);
+  --text-muted: var(--neutral-250);
+  --border: var(--neutral-800);
+  --border-strong: var(--neutral-500);
+  --accent: var(--clay-300);
+  --accent-hover: var(--clay-400);
+  --accent-ink: var(--clay-300);
+  --accent-subtle: var(--clay-900);
+  --on-accent: var(--neutral-950);
+  --brand: var(--clay-400);
+  --brand-secondary: var(--neutral-250);
+  --art-stroke: var(--neutral-150);
+  --art-faint: var(--neutral-600);
+  --focus-ring: var(--clay-300);
+  --warning: #edbc79;
+  --danger: #ff9686;
+  --on-danger: var(--neutral-950);
+  --thumb: var(--neutral-950);
+  --shadow-xs: 0 0.0625rem 0.125rem rgb(0 0 0 / 15%);
+  --shadow-sm: 0 0.125rem 0.5rem rgb(0 0 0 / 20%);
+  --shadow-md: 0 0.5rem 1.75rem rgb(0 0 0 / 24%);
+  --shadow-lg: 0 1.25rem 4rem rgb(0 0 0 / 35%);
+}
+
+:root:lang(zh-TW), :root:lang(zh-Hant) { --font-local: "PingFang TC", "Microsoft JhengHei"; }
+:root:lang(zh-HK), :root:lang(yue) { --font-local: "PingFang HK", "Microsoft JhengHei"; }
+:root:lang(ja) { --font-local: "Hiragino Sans", "Yu Gothic UI"; }
+:root:lang(ko) { --font-local: "Apple SD Gothic Neo", "Malgun Gothic"; }
+
+@media (min-width: 80rem) { :root { --ui-scale: 1.0625; } }
+@media (min-width: 100rem) { :root { --ui-scale: 1.125; } }
+@media (max-width: 47.999rem) {
+  :root {
+    --page-inset: var(--space-6);
+    --nav-clearance: var(--space-28);
+    --title-height: var(--space-14);
+  }
+}
